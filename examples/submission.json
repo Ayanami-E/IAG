@@ -1,0 +1,18 @@
+{
+  "question_id": "q_demo",
+  "route_id": "r_demo",
+  "final_answer": "DEMO",
+  "steps": [
+    {
+      "id": "s1",
+      "action": "ground",
+      "bbox": [10, 10, 50, 50],
+      "crop_uri": "examples/crop.png",
+      "similarity": {"ncc": 0.91, "ssim": 0.88},
+      "keypoints": {"inliers": 10},
+      "ocr": [{"text": "DEMO", "bbox": [10, 10, 20, 10]}],
+      "desc": "zoom then read"
+    }
+  ],
+  "metadata": {"model": "Mini-o3-like", "seed": 7}
+}

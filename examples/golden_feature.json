@@ -1,0 +1,22 @@
+{
+  "feature_id": "feat_ecai_poster_001",
+  "version": 1,
+  "sources": ["ecai_poster.jpg"],
+  "presence": {
+    "class": "poster",
+    "templates": []
+  },
+  "geometry": {
+    "roi": null,
+    "shape": "rect"
+  },
+  "text": {
+    "regex": "(ECAI|EUROPEAN\\s+CONFERENCE\\s+ON\\s+ARTIFICIAL\\s+INTELLIGENCE|19\\s*[-–]\\s*24\\s*October\\s*2024|Santiago\\s+de\\s+Compostela|2024)",
+    "year_range": [2023, 2025]
+  },
+  "weights": {
+    "presence": 0.25,
+    "geometry": 0.15,
+    "text": 0.60
+  }
+}
