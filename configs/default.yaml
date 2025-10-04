@@ -2,11 +2,15 @@ calib:
   t_p: 0.30   # presence
   t_g: 0.30   # geometry
   t_t: 0.30   # text
-  t_step: 0.45
-  K: 1
-  delta_min: 0.30
+  t_step: 0.55
+  K: 2        # 建议提高到2：至少两路过阈值
 yolo:
   enabled: true
-  weights: "yolov8n.pt"   # 首次会自动下载
+  weights: "yolov8n.pt"
   conf: 0.25
   iou: 0.50
+  floor: 0.50
+minimality:
+  enabled: true
+  drop_ratio: 0.10
+  delta_min: 0.30   # 仅写日志，不 gate

@@ -1,0 +1,101 @@
+﻿id,image,problem,solution,answer,AnswerCorrect,StepValidity,EGA,OA,SV_from_api,logs,MinimalityDrop
+visual_probe_easy_40,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_40.jpg,"<image>
+What is the first word in the lower left corner of the text?",Giang,,0,0,0,0,0,['step=s1 s_presence=0.77 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_54,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_54.jpg,"<image>
+What is the man with the crossbody bag in the lower right corner of the image wearing on his wrist?",watch,,0,0,0,0,0,['step=s1 s_presence=0.85 s_geo=0.50 s_txt=0.00 s_step=0.05 votes=2 ok=False'],
+visual_probe_easy_12,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_12.jpg,"<image>
+What color is the ankle band on the feet of the seventh person in the dark blue checked robe from the left?",yellow,,0,0,0,0,0,['step=s1 s_presence=0.87 s_geo=0.50 s_txt=0.00 s_step=0.05 votes=2 ok=False'],
+visual_probe_easy_13,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_13.jpg,"<image>
+What color shirt is the man standing below the stage wearing for the filming?",pink,,0,0,0,0,0,['step=s1 s_presence=0.67 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_14,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_14.jpg,"<image>
+What is in the hand of the person in the blue jean jacket in the picture?",camera,,0,0,0,0,0,['step=s1 s_presence=0.86 s_geo=0.50 s_txt=0.00 s_step=0.05 votes=2 ok=False'],
+visual_probe_easy_23,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_23.jpg,"<image>
+What is written at the bottom of the oil painting on the wall on the right side of the picture?",VINTAGE,,0,0,0,0,0,['step=s1 s_presence=0.88 s_geo=0.50 s_txt=0.00 s_step=0.05 votes=2 ok=False'],
+visual_probe_easy_64,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_64.jpg,"<image>
+How many animals are in the sky in the picture?",one,,0,0,0,0,0,['step=s1 s_presence=0.27 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=1 ok=False'],
+visual_probe_easy_27,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_27.jpg,"<image>
+Is the spout of the teapot on the middle table facing left or right?",left,,0,0,0,0,0,['step=s1 s_presence=0.91 s_geo=0.50 s_txt=0.00 s_step=0.05 votes=2 ok=False'],
+visual_probe_easy_38,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_38.jpg,"<image>
+What is on the head of the human statue on the building?",Helmet,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_87,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_87.jpg,"<image>
+Is the front of the white vehicle on the road below the bridge opening facing left or right?",right,,0,0,0,0,0,['step=s1 s_presence=0.64 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_129,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_129.jpg,"<image>
+What color is the man's mask in the picture?",white,,0,0,0,0,0,['step=s1 s_presence=0.32 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=2 ok=False'],
+visual_probe_easy_84,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_84.jpg,"<image>
+What shape is the off-white thing in the middle of the base of the second blue Ferris wheel carriage above?",Circle,,0,0,0,0,0,['step=s1 s_presence=0.65 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_115,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_115.jpg,"<image>
+How many different prices are shown on the hotel billboard?",two,,0,0,0,0,0,['step=s1 s_presence=0.59 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_136,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_136.jpg,"<image>
+What is the shape of the water heater on the roof of the third house?",cylindrical,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_86,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_86.jpg,"<image>
+ Is the red object on the kitchen platform on the left side of the picture drink or fruit?",fruit,,0,0,0,0,0,['step=s1 s_presence=0.54 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_124,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_124.jpg,"<image>
+What color is the bucket in the picture?",red,,0,0,0,0,0,['step=s1 s_presence=0.31 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=2 ok=False'],
+visual_probe_easy_72,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_72.jpg,"<image>
+What color are the trousers of the child outside the iron net on the left?",blue,,0,0,0,0,0,['step=s1 s_presence=0.67 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_3,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_3.jpg,"<image>
+ Is the tricycle on the right side of the central road below in the picture facing left or right?",right,,0,0,0,0,0,['step=s1 s_presence=0.51 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_74,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_74.jpg,"<image>
+ What color is the flag at the end of the street?",red,,0,0,0,0,0,['step=s1 s_presence=0.52 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_59,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_59.jpg,"<image>
+What pattern is in the circular relief located between the golden sculpture and the eagle-shaped sculpture?",flower,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_45,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_45.jpg,"<image>
+What is written on the front of the first car counting from right to left on the road?",POLIZEI,,0,0,0,0,0,['step=s1 s_presence=0.30 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=2 ok=False'],
+visual_probe_easy_30,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_30.jpg,"<image>
+On the road in the bottom right corner of the picture, is the yellow car on the left or right side of the bus?",right,,0,0,0,0,0,['step=s1 s_presence=0.25 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=1 ok=False'],
+visual_probe_easy_123,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_123.jpg,"<image>
+What color is the entity  at the top of the pole to the right of the red flag planted on the beach?",red,,0,0,0,0,0,['step=s1 s_presence=0.62 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_112,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_112.jpg,"<image>
+What is the lady on the far left holding?", camera,,0,0,0,0,0,['step=s1 s_presence=0.72 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_111,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_111.jpg,"<image>
+What is the last number of the inscription on the base of the sculpture?",1879,,0,0,0,0,0,['step=s1 s_presence=0.25 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=1 ok=False'],
+visual_probe_easy_22,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_22.jpg,"<image>
+Is the arrow on the spire of the building to the right of the red tower-top building in the middle of the picture pointing left or right?",right,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_53,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_53.jpg,"<image>
+Is the front of the black car on the far right facing left or right?",right,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_99,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_99.jpg,"<image>
+What color hat is the person in the distance wearing?",white,,0,0,0,0,0,['step=s1 s_presence=0.28 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=1 ok=False'],
+visual_probe_easy_18,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_18.jpg,"<image>
+How many floors does the house above the blue house at the bottom have?",three,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_70,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_70.jpg,"<image>
+Is the word under the statue ball in the middle Chinese or English?",English,,0,0,0,0,0,['step=s1 s_presence=0.60 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_120,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_120.jpg,"<image>
+What animal is on the left side of the badge in the center of the building?",kangaroo,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_8,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_8.jpg,"<image>
+Is the person in black clothes in the lower left corner carrying his bag on the left or right?",right,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_10,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_10.jpg,"<image>
+Is the statue in the middle wearing shoes or barefoot",barefoot,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_117,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_117.jpg,"<image>
+How many birds are there in the sky?", Three.,,0,0,0,0,0,['step=s1 s_presence=0.29 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=1 ok=False'],
+visual_probe_easy_126,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_126.jpg,"<image>
+What color is the oil drum hanging on the wall above the roof of the third building from left to right at the bottom of the picture?",blue,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_68,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_68.jpg,"<image>
+How many zebras are there in the picture?",2,,0,0,0,0,0,['step=s1 s_presence=0.49 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_116,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_116.jpg,"<image>
+Under the three flags in front of the notice board on the right side of the picture,is the person in red on the left or right of the person in white?",right,,0,0,0,0,0,['step=s1 s_presence=0.67 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_15,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_15.jpg,"<image>
+How many excavators are there in the mud in the upper right corner?",two,,0,0,0,0,0,['step=s1 s_presence=0.48 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_58,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_58.jpg,"<image>
+Is the person on the far left in the picture male or female?",female,,0,0,0,0,0,['step=s1 s_presence=0.64 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_1,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_1.jpg,"<image>
+What color is the hat on the person on the right side of the yellow basket on the left side of the Ferris wheel?",white,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_19,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_19.jpg,"<image>
+Is the little girl in front of the stroller on the left side of the image has long hair or short hair?",long hair,,0,0,0,0,0,['step=s1 s_presence=0.29 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=1 ok=False'],
+visual_probe_easy_37,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_37.jpg,"<image>
+Is the person carrying a bag on the left side of the bridge deck standing or walking?",walking,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_101,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_101.jpg,"<image>
+What does the man at the entrance of the white building on the right have on his face?",glasses,,0,0,0,0,0,['step=s1 s_presence=0.45 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=2 ok=False'],
+visual_probe_easy_69,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_69.jpg,"<image>
+Counting from left to right, what number is written on the bottle of green liquid on the first windowsill?",7,,0,0,0,0,0,['step=s1 s_presence=0.95 s_geo=0.50 s_txt=0.00 s_step=0.05 votes=2 ok=False'],
+visual_probe_easy_140,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_140.jpg,"<image>
+What color are the shoes of the man in red in the lower left corner?",white,,0,0,0,0,0,['step=s1 s_presence=0.44 s_geo=0.50 s_txt=0.00 s_step=0.03 votes=2 ok=False'],
+visual_probe_easy_44,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_44.jpg,"<image>
+Is the neon sign behind the Ferris wheel straight or curved?",curved,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_118,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_118.jpg,"<image>
+What material are the chairs on the middle island made of?",wooden,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_51,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_51.jpg,"<image>
+What is the shape of the table on the far left of the terrace on the third floor of the house on the far right of the image?",rectangle,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_130,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_130.jpg,"<image>
+What color is the second bucket from the left on the balcony?", green,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
+visual_probe_easy_41,G:\数据集\VisualProbe_Easy\data\visual_probe_easy_41.jpg,"<image>
+What letter is opposite S on the top left of the building?",N,,0,0,0,0,0,['step=s1 s_presence=0.50 s_geo=0.50 s_txt=0.00 s_step=0.04 votes=2 ok=False'],
